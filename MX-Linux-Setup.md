@@ -27,7 +27,16 @@ Edit `/usr/share/X11/xorg.conf.d/40-libinput.conf` to have `Option "Tapping" "on
 
 ### Key repeat for better `vim` experience
 
+Add a line like this to the i3 configuration `.config/i3/config`:
+
+```
+exec --no-startup-id /usr/bin/xset r rate 200 100
+```
+
 ### Swap Ctrl and CapsLock
 
+Another line in `.config/i3/config`:
 
-
+```
+exec --no-startup-id /usr/bin/setxkbmap -option "ctrl:swapcaps"
+```
