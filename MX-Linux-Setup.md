@@ -8,3 +8,14 @@ For future reference, the commands that were executed to set up `Grub2` and also
 
 * `update-grub`
 * `update-initramfs -u -t -k all`
+
+## Natural scrolling
+
+## i3 tweaks
+
+### Key repeat for better `vim` experience
+
+### Swap Ctrl and CapsLock
+
+
+
