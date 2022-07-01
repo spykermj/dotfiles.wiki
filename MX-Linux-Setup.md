@@ -16,6 +16,9 @@ For future reference, the commands that were executed to set up `Grub2` and also
 
 Edit `/usr/share/X11/xorg.conf.d/40-libinput.conf` to have `Option "NaturalScrolling" "True"` for all pointer input types.
 
+## Tap to click
+
+Edit `/usr/share/X11/xorg.conf.d/40-libinput.conf` to have `Option "Tapping" "on"` for the touchpad.
 
 ## i3 install
 
