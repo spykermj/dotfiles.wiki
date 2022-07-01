@@ -11,7 +11,11 @@ For future reference, the commands that were executed to set up `Grub2` and also
 
 ## Natural scrolling
 
-## i3 tweaks
+## i3 install
+
+* `sudo apt update`
+* `sudo apt install i3`
+* 
 
 ### Key repeat for better `vim` experience
 
