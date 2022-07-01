@@ -11,11 +11,15 @@ For future reference, the commands that were executed to set up `Grub2` and also
 
 ## Natural scrolling
 
+* `sudo apt remove --purge xserver-xorg-input-synaptics xserver-xorg-input-evdev`
+* `sudo rm /etc/X11/xorg.conf.d/10-evdev.conf /etc/X11/xorg.conf.d/20-synaptics.conf`
+* edit 
+
 ## i3 install
 
 * `sudo apt update`
 * `sudo apt install i3`
-* 
+* edit `/usr/share/X11/xorg.conf.d/40-libinput.conf` to have `Option "NaturalScrolling" "True"` for all pointer input
 
 ### Key repeat for better `vim` experience
 
