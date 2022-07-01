@@ -19,7 +19,9 @@ For future reference, the commands that were executed to set up `Grub2` and also
 
 * `sudo apt update`
 * `sudo apt install i3`
-* edit `/usr/share/X11/xorg.conf.d/40-libinput.conf` to have `Option "NaturalScrolling" "True"` for all pointer input
+* edit `/usr/share/X11/xorg.conf.d/40-libinput.conf`
+
+to have `Option "NaturalScrolling" "True"` for all pointer input
 
 ### Key repeat for better `vim` experience
 
