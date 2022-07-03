@@ -2,12 +2,9 @@
 
 ## Partitioning
 
-The initial install mostly works, but there are some annoyances. Do NOT initially encrypt the boot or root partition as the partition encryption tools use version 2 format of the LUKS headers for encryption. `Grub2` does not yet support this version. Boot partition encryption is probably something to always avoid, but I do hope to eventually work out how to encrypt the root partition with the LUKS version 1 headers so `Grub2` can work with it.
+The initial install mostly works, but there are some annoyances. Do NOT encrypt the boot partition as the partition encryption tools use version 2 format of the LUKS headers for encryption. `Grub2` does not yet support this version.
 
-For future reference, the commands that were executed to set up `Grub2` and also how to set up the initramfs are as follows:
-
-* `update-grub`
-* `update-initramfs -u -t -k all`
+It is possible to configure encryption for all disks aside from boot. For now, I'm happy with this, but should I change my mind and look to set up encryption on the boot partition, this [page](https://cryptsetup-team.pages.debian.net/cryptsetup/encrypted-boot.html) seems promising.
 
 ## Natural scrolling
 
